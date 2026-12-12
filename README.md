@@ -4,7 +4,7 @@
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=00CFFF&center=true&vCenter=true&width=780&lines=Hi%2C+I'm+Sudeep+J.+Shivashettar+%F0%9F%91%8B;Full-Stack+Developer+%7C+Backend+%26+Cloud;Node.js+%C2%B7+PostgreSQL+%C2%B7+React+%C2%B7+Docker;Built+platforms+handling+6%2C000%2B+registrations;Open+to+full-time+roles+%26+internships)](https://www.sudeepbro.in)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=00CFFF&center=true&vCenter=true&width=780&lines=Hi%2C+I'm+Sudeep+J+Shivashettar+%F0%9F%91%8B;Full-Stack+Developer+%7C+Backend+%26+Cloud;Node.js+%C2%B7+PostgreSQL+%C2%B7+React+%C2%B7+Docker;Built+platforms+handling+6%2C000%2B+registrations;Open+to+full-time+roles+%26+internships)](https://www.sudeepbro.in)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-sudeepbro.in-6C63FF?style=for-the-badge&logo=safari&logoColor=white)](https://www.sudeepbro.in)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sudeepshivashettar/)
