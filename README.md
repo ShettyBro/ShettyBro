@@ -1,12 +1,15 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=230&section=header&text=Sudeep%20J%20Shivashettar&fontSize=44&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Backend%20%26%20Cloud&descAlignY=58&animation=fadeIn" alt="Sudeep J Shivashettar" />
+<img src="https://raw.githubusercontent.com/ShettyBro/ShettyBro/main/pics/yt%20banner.png" width="100%" alt="Sudeep J Shivashettar" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=00CFFF&center=true&vCenter=true&width=760&lines=Full-Stack+Developer+%7C+MCA+Student;Node.js+%C2%B7+PostgreSQL+%C2%B7+React+%C2%B7+Docker;Built+platforms+handling+6%2C000%2B+registrations;Seeking+a+Software+Dev+Internship+%E2%80%93+Feb+2027)](https://www.sudeepbro.in)
+<br/>
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=00CFFF&center=true&vCenter=true&width=780&lines=Hi%2C+I'm+Sudeep+J.+Shivashettar+%F0%9F%91%8B;Full-Stack+Developer+%7C+Backend+%26+Cloud;Node.js+%C2%B7+PostgreSQL+%C2%B7+React+%C2%B7+Docker;Built+platforms+handling+6%2C000%2B+registrations;Open+to+full-time+roles+%26+internships)](https://www.sudeepbro.in)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-sudeepbro.in-6C63FF?style=for-the-badge&logo=safari&logoColor=white)](https://www.sudeepbro.in)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sudeepshivashettar/)
 [![Email](https://img.shields.io/badge/Email-Get_in_touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sudeepshivashettar2022@gmail.com)
+![Profile Views](https://komarev.com/ghpvc/?username=ShettyBro&color=00CFFF&style=for-the-badge&label=PROFILE+VIEWS)
 
 </div>
 
@@ -14,12 +17,23 @@
 
 ## 👋 About me
 
-I'm an **MCA student at Acharya Institute of Technology, Bengaluru**, and a full-stack developer who likes backend systems, cloud deployment and getting real products in front of real users.
+<table>
+<tr>
+<td width="190" align="center" valign="top">
+<img src="https://raw.githubusercontent.com/ShettyBro/ShettyBro/main/pics/profile-pic.png" width="170" alt="Sudeep J Shivashettar" />
+</td>
+<td valign="top">
 
-Over the last year I have designed, deployed and run **five production platforms**, for a university-level cultural fest, a school, and college clubs, handling **6,000+ registrations and ₹21 lakh+ in payments**. My MCA project, **BlockCred**, anchors academic credentials on a blockchain and uses zero-knowledge proofs for privacy-preserving verification.
+I'm an **MCA student at Acharya Institute of Technology, Bengaluru**, and a full-stack developer who loves backend systems, cloud deployment and shipping real products to real users.
 
-> 🎯 **Currently looking for:** a 4–6 month **Software Development Internship** (backend / full-stack), hybrid or remote, starting **February 2027**.
-> 📚 **Currently learning:** system design, the MERN stack, and Docker-based deployment workflows.
+I have designed, deployed and run **five production platforms** for a university-level cultural fest, a school and college clubs, handling **6,000+ registrations and ₹21 lakh+ in payments**. My MCA project, **BlockCred**, anchors academic credentials on a blockchain and uses zero-knowledge proofs for privacy-preserving verification.
+
+🎯 **Open to** full-time roles and internships in backend / full-stack engineering (hybrid or remote).
+📚 **Exploring:** system design, MERN, Docker and CI/CD workflows.
+
+</td>
+</tr>
+</table>
 
 <div align="center">
 
@@ -66,21 +80,7 @@ Over the last year I have designed, deployed and run **five production platforms
 | 🎬 **FilmyAdda** <br/>*BCA main project* | Serverless OTT streaming platform with JWT auth and Azure Blob media storage | Azure SQL, Azure Blob, Netlify Functions | [Live](https://filmyadda-srverless.netlify.app/) · [Repo](https://github.com/ShettyBro/Fillmyadda-2.0-serverless) |
 | ⚙️ **CPU Scheduling Simulator** | Interactive FCFS / SJF / Priority / Round Robin visualizer with Gantt charts | React, Vite, Tailwind | [Live](https://scheduling-simulator-bice.vercel.app/) · [Repo](https://github.com/ShettyBro/scheduling-simulator) |
 
-<details>
-<summary><b>📸 Screenshots</b></summary>
-<br/>
-
-<div align="center">
-
-| VTU Fest | FilmyAdda | CPU Scheduler |
-|:---:|:---:|:---:|
-| <img src="https://www.sudeepbro.in/assets/images/vtu-fest/1.png" width="300" alt="VTU Fest dashboard" /> | <img src="https://www.sudeepbro.in/assets/images/filmyadda/1.png" width="300" alt="FilmyAdda" /> | <img src="https://www.sudeepbro.in/assets/images/cpu-scheduler/1.png" width="300" alt="CPU Scheduling Simulator" /> |
-
-</div>
-
-</details>
-
-> 🔒 The VTU Fest backend and Android app are private repositories. Happy to walk through the architecture in an interview.
+> 🔒 The VTU Fest backend and Android app are private repositories. Happy to walk through the architecture on request.
 
 ---
 
@@ -112,6 +112,10 @@ Over the last year I have designed, deployed and run **five production platforms
 <img src="https://github-readme-stats.vercel.app/api?username=ShettyBro&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0d1117&title_color=6C63FF&icon_color=6C63FF&text_color=c9d1d9" height="170" alt="GitHub stats" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShettyBro&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=6C63FF&text_color=c9d1d9&langs_count=8" height="170" alt="Top languages" />
 
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ShettyBro&theme=tokyo-night&bg_color=0d1117&color=6C63FF&line=6C63FF&point=FF6B6B&hide_border=true" width="95%" alt="Contribution activity" />
+
 </div>
 
 ---
@@ -120,12 +124,12 @@ Over the last year I have designed, deployed and run **five production platforms
 
 ### 📬 Let's connect
 
-I'm open to internship opportunities from **February 2027**. The fastest way to reach me is email or LinkedIn.
+Open to full-time roles and internships. The fastest way to reach me is email or LinkedIn.
 
 [![Email](https://img.shields.io/badge/sudeepshivashettar2022%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:sudeepshivashettar2022@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/in%2Fsudeepshivashettar-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sudeepshivashettar/)
 [![Portfolio](https://img.shields.io/badge/sudeepbro.in-6C63FF?style=flat-square&logo=safari&logoColor=white)](https://www.sudeepbro.in)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" alt="" />
+<img src="https://raw.githubusercontent.com/ShettyBro/ShettyBro/main/pics/yt%20banner.png" width="100%" alt="" />
 
 </div>
