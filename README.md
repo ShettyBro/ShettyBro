@@ -109,15 +109,15 @@ I have designed, deployed and run **five production platforms** for a university
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=ShettyBro&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0d1117&title_color=6C63FF&icon_color=6C63FF&text_color=c9d1d9" height="170" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShettyBro&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=6C63FF&text_color=c9d1d9&langs_count=8" height="170" alt="Top languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=ShettyBro&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0d1117&title_color=6C63FF&icon_color=6C63FF&text_color=c9d1d9" height="180" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShettyBro&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=6C63FF&text_color=c9d1d9&langs_count=8" height="180" />
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ShettyBro&theme=tokyo-night&bg_color=0d1117&color=6C63FF&line=6C63FF&point=FF6B6B&hide_border=true" width="95%" alt="Contribution activity" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=ShettyBro&theme=tokyonight&hide_border=true&background=0d1117&stroke=6C63FF&ring=6C63FF&fire=FF6B6B&currStreakLabel=6C63FF" width="49%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ShettyBro&theme=tokyo-night&bg_color=0d1117&color=6C63FF&line=6C63FF&point=FF6B6B&hide_border=true" width="49%" />
 
 </div>
-
 ---
 
 <div align="center">
