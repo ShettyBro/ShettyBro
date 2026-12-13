@@ -37,7 +37,7 @@ I have designed, deployed and run **five production platforms** for a university
 
 <div align="center">
 
-| 🏫 **214** colleges onboarded | 👥 **6,000+** registrations handled | 💰 **₹21 L+** payments processed | 🚀 **5** production deployments |
+| 🏫 **86+** colleges onboarded | 👥 **6,000+** registrations handled | 💰 **₹21 L+** payments processed | 🚀 **5** production deployments |
 |:---:|:---:|:---:|:---:|
 
 </div>
@@ -115,7 +115,7 @@ I have designed, deployed and run **five production platforms** for a university
 <br/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=ShettyBro&theme=tokyonight&hide_border=true&background=0d1117&stroke=6C63FF&ring=6C63FF&fire=FF6B6B&currStreakLabel=6C63FF" width="49%" />
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ShettyBro&theme=tokyo-night&bg_color=0d1117&color=6C63FF&line=6C63FF&point=FF6B6B&hide_border=true" width="49%" />
+
 
 </div>
 
