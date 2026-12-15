@@ -133,13 +133,7 @@ Open to full-time roles and internships in backend / full-stack engineering: rem
 
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/shettybro)
 
-<br/><br/>
-
-<img src="https://raw.githubusercontent.com/ShettyBro/ShettyBro/main/pics/codexshetty_logo.png" width="60" alt="CodeXShetty" />
-
-**&lt; CodeXShetty /&gt; - Build things that matter. Ship fast. Learn always.**
-
-*Developed by ShettyBro - Sudeep J Shivashettar*
+<br/>
 
 <img src="https://raw.githubusercontent.com/ShettyBro/ShettyBro/main/pics/yt%20banner.png" width="100%" alt="" />
 
