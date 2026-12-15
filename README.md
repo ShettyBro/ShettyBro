@@ -4,7 +4,7 @@
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=00CFFF&center=true&vCenter=true&width=780&lines=Hi%2C+I'm+Sudeep+J+Shivashettar+%F0%9F%91%8B;Full-Stack+Developer+%7C+Backend+%26+Cloud;Node.js+%C2%B7+PostgreSQL+%C2%B7+React+%C2%B7+Docker;Built+platforms+handling+6%2C000%2B+registrations;Open+to+full-time+roles+%26+internships)](https://www.sudeepbro.in)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=00CFFF&center=true&vCenter=true&width=780&lines=Hi%2C+I'm+Sudeep+J+Shivashettar+%F0%9F%91%8B;Full-Stack+Developer+%7C+Backend+%26+Cloud;Node.js+%C2%B7+PostgreSQL+%C2%B7+React+%C2%B7+Docker;Built+platforms+handling+6%2C000%2B+registrations;Open+to+full-time+roles+%26+internships;Remote+%7C+Hybrid+%7C+On-site+-+Relocate+anywhere+in+India+-+Night+shifts+for+international+clients)](https://www.sudeepbro.in)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-sudeepbro.in-6C63FF?style=for-the-badge&logo=safari&logoColor=white)](https://www.sudeepbro.in)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sudeepshivashettar/)
@@ -28,7 +28,7 @@ I'm an **MCA student at Acharya Institute of Technology, Bengaluru**, and a full
 
 I have designed, deployed and run **five production platforms** for a university-level cultural fest, a school and college clubs, handling **6,000+ registrations and ₹21 lakh+ in payments**. My MCA project, **BlockCred**, anchors academic credentials on a blockchain and uses zero-knowledge proofs for privacy-preserving verification.
 
-🎯 **Open to** full-time roles and internships in backend / full-stack engineering (hybrid or remote).
+🎯 **Open to** full-time roles and internships in backend / full-stack engineering: remote, hybrid or on-site, ready to relocate anywhere in India, and glad to work night shifts for international clients.
 📚 **Exploring:** system design, MERN, Docker and CI/CD workflows.
 
 </td>
@@ -37,7 +37,7 @@ I have designed, deployed and run **five production platforms** for a university
 
 <div align="center">
 
-| 🏫 **86+** colleges onboarded | 👥 **6,000+** registrations handled | 💰 **₹21 L+** payments processed | 🚀 **5** production deployments |
+| 🏫 **86+** participating colleges | 👥 **6,000+** registrations handled | 💰 **₹21 L+** payments processed | 🚀 **5** production deployments |
 |:---:|:---:|:---:|:---:|
 
 </div>
@@ -70,8 +70,8 @@ I have designed, deployed and run **five production platforms** for a university
 
 | Project | What it does | Stack | Links |
 |:---|:---|:---|:---:|
-| 🔗 **BlockCred** <br/>*MCA main project* | Decentralized academic credential platform. ECDSA-signed certificates anchored on Ethereum Sepolia, zero-knowledge proofs ("CGPA above 7.5" without revealing the record), four role-based portals | React, TypeScript, Node.js, Express, Prisma, PostgreSQL, Solidity, Docker | [Live](https://blockcred.sudeepbro.in/) · [Repo](https://github.com/ShettyBro/BlockCread-Prototype) |
-| 🎭 **Acharya VTU Habba 2026** <br/>*Internship + Technical Head* | Event platform for the 25th VTU Youth Festival: **2,889 students, 214 colleges, ₹5.08 L verified payments**, RBAC dashboards, ID-card generation, QR check-in web + Android app | React, Node.js, Express, PostgreSQL, Azure Blob, Kotlin | [Live](https://vtufest2026.acharyahabba.com/) · [Web repo](https://github.com/ShettyBro/VTUFest) |
+| 🔗 **BlockCred** <br/>*MCA main project* | Decentralized academic credential platform. ECDSA-signed certificates anchored on Ethereum Sepolia, zero-knowledge proofs ("CGPA above 7.5" without revealing the record), four role-based portals | React, TypeScript, Node.js, Express, Prisma, PostgreSQL, Solidity, Docker | [Live](https://blockcred.sudeepbro.in/) · Private repo - walkthrough on request |
+| 🎭 **Acharya VTU Habba 2026** <br/>*Internship + Technical Head* | Event platform for the 25th VTU Youth Festival: **2,889 students across 214 registered colleges (86+ participating), ₹5.08 L verified payments**, RBAC dashboards, ID-card generation, QR check-in web + Android app | React, Node.js, Express, PostgreSQL, Azure Blob, Kotlin | [Live](https://vtufest2026.acharyahabba.com/) · [Web repo](https://github.com/ShettyBro/VTUFest) |
 | 💃 **Dandiya Night 2026** | Registration, payment verification and QR-pass entry for the Sahitya Club event: **3,000+ registrations, ₹4.53 L+** | React, TypeScript, Express, Prisma, PostgreSQL, Docker | [Live](https://dandiya.acharyahabba.com/) · [Repo](https://github.com/ShettyBro/dandiya-reg) |
 | 🏛️ **Cotton SMUN '26** <br/>*Paid client project* | Registration and admin platform for Bishop Cotton Boys' School: **431 individual + 11 delegation registrations, ₹8.68 L in fees** | React, Node.js, Prisma, PostgreSQL | [Live](https://www.cottonsmun26.com/) · [Repo](https://github.com/ShettyBro/CottonSMUN26) |
 | 🌐 **AiCon '26 Portal** <br/>*USG Website & IT* | Conference site and admin dashboard for the Acharya MUN: **₹3.2 L collected**, Excel exports | React, TypeScript, Prisma, PostgreSQL, Vercel | [Repo](https://github.com/ShettyBro/aimunsoc-2026) |
@@ -91,14 +91,14 @@ I have designed, deployed and run **five production platforms** for a university
 | **Full Stack Developer Intern & Technical Head** | Acharya VTU Habba, Acharya Institute of Technology | Jan – Apr 2026 |
 | **Freelance Full Stack Developer** | Paid client projects (school event, research project) | May – Jul 2026 |
 | **Under-Secretary-General, Website & IT** | AiCon '26, Acharya Model United Nations | 2026 |
-| **President & Immediate Past President** | Rotaract Club of KLE's GH BCA College (36 members) | Jul 2023 – Jun 2025 |
-| **Treasurer** | Rotaract Club of KLE's GH BCA College | Jul 2022 – Jun 2023 |
+| **Treasurer** | Rotaract Club of KLE's GH BCA College | Jul 2023 - Jun 2024 |
+| **President** | Rotaract Club of KLE's GH BCA College (36 members) | Jul 2024 - Jun 2025 |
 
 ---
 
 ## 🏆 Recognition
 
-- 🥇 **Most Enthusiastic President Award**, Rotaract District 3170 (2024)
+- 🥇 **Most Enthusiastic President Award**, Rotaract District 3170
 - 💻 Hackathons: **CodeFury 9.0**, **Tech Habba Big Hack 2025**, **Technova 2K25**
 - 📜 Rotary Leadership Institute (Part I) · Rotaract Gurukul Graduate · Fundamentals of Computer Networks & OS
 - 🐙 GitHub Student Developer Pack
@@ -125,11 +125,21 @@ I have designed, deployed and run **five production platforms** for a university
 
 ### 📬 Let's connect
 
-Open to full-time roles and internships. The fastest way to reach me is email or LinkedIn.
+Open to full-time roles and internships in backend / full-stack engineering: remote, hybrid or on-site, ready to relocate anywhere in India, and glad to work night shifts for international clients. The fastest way to reach me is email or LinkedIn.
 
 [![Email](https://img.shields.io/badge/sudeepshivashettar2022%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:sudeepshivashettar2022@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/in%2Fsudeepshivashettar-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sudeepshivashettar/)
 [![Portfolio](https://img.shields.io/badge/sudeepbro.in-6C63FF?style=flat-square&logo=safari&logoColor=white)](https://www.sudeepbro.in)
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/shettybro)
+
+<br/><br/>
+
+<img src="https://raw.githubusercontent.com/ShettyBro/ShettyBro/main/pics/codexshetty_logo.png" width="60" alt="CodeXShetty" />
+
+**&lt; CodeXShetty /&gt; - Build things that matter. Ship fast. Learn always.**
+
+*Developed by ShettyBro - Sudeep J Shivashettar*
 
 <img src="https://raw.githubusercontent.com/ShettyBro/ShettyBro/main/pics/yt%20banner.png" width="100%" alt="" />
 
