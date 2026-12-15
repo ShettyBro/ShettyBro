@@ -98,7 +98,7 @@ I have designed, deployed and run **five production platforms** for a university
 
 ## 🏆 Recognition
 
-- 🥇 **Most Enthusiastic President Award**, Rotaract District 3170
+- 🥇 **Most Enthusiastic President Award**, Rotaract Gurukul (District 3170), Jun 2024
 - 💻 Hackathons: **CodeFury 9.0**, **Tech Habba Big Hack 2025**, **Technova 2K25**
 - 📜 Rotary Leadership Institute (Part I) · Rotaract Gurukul Graduate · Fundamentals of Computer Networks & OS
 - 🐙 GitHub Student Developer Pack
